@@ -11,12 +11,14 @@ import {
   KEY_DESCRIPTION_EXCLUDING_MODIFIER_REGEXP,
   META_DESCRIPTION_REGEXP,
   MODIFIER_KEY_DESCRIPTION_REGEXP,
+  NUMERIC_KEYPAD_KEY_DESCRIPTION_REGEXP,
   SHIFT_DESCRIPTION_REGEXP,
   UNDETECTABLE_KEY_DESCRIPTION_REGEXP,
 } from '@/constants/key-description-regexp'
 import KEY_DESCRIPTION_TO_KEY_MAP from '@/constants/key-description-to-key-map'
 import {
   MODIFIED_KEY_REGEXP,
+  NUMERIC_KEYPAD_KEY_REGEXP,
   UNDETECTABLE_KEY_REGEXP,
 } from '@/constants/key-regexp'
 import {
@@ -41,6 +43,9 @@ export default async function createShortcuts(csvPath: string) {
 
   const shortcuts = []
   for (const record of records) {
+    if (record.keysDescription === 'unassigned') {
+      continue
+    }
     const shortcut = createShortcut(record)
 
     shortcuts.push(shortcut)
@@ -66,6 +71,7 @@ export const createShortcut = (shortcutRaw: ShortcutDescription) => {
     isAvailable: false,
     unavailableReason: null,
     needsFillInBlankMode: false,
+    hasSequentialKeyCombinations: false,
   }
 
   if (NEEDS_CUSTOMIZED_MODIFIER_KEY_REGEXP.test(shortcut.keysDescription)) {
@@ -100,11 +106,17 @@ export const createShortcut = (shortcutRaw: ShortcutDescription) => {
     )
   ) {
     shortcut.unavailableReason = 'hasModifiedKey'
+  } else if (shortcut.keysDescription === 'unassigned') {
+    shortcut.unavailableReason = 'isUnassigned'
   } else {
     shortcut.isAvailable = true
   }
 
   shortcut.needsFillInBlankMode = needsFillInBlankMode(shortcut.keysDescription)
+  shortcut.hasSequentialKeyCombinations = hasSequentialKeyCombinations(
+    shortcut.app,
+    shortcut.keysDescription
+  )
 
   return shortcut
 }
@@ -139,7 +151,11 @@ const extractKey = (shortcutDescription: string) => {
   if (matched) {
     let matchedKey = matched[0] as string
 
-    if (UNDETECTABLE_KEY_REGEXP.test(matchedKey)) return null
+    if (
+      UNDETECTABLE_KEY_REGEXP.test(matchedKey) ||
+      NUMERIC_KEYPAD_KEY_REGEXP.test(matchedKey)
+    )
+      return null
 
     matchedKey = KEY_DESCRIPTION_TO_KEY_MAP.get(matchedKey) ?? matchedKey
     matchedKey = matchedKey.length === 1 ? matchedKey.toLowerCase() : matchedKey
@@ -154,6 +170,10 @@ const needsFillInBlankMode = (description: string) => {
   return (
     HAS_MOUSE_ACTIONS_REGEXP.test(description) ||
     HAS_OTHER_ACTIONS_REGEXP.test(description) ||
-    UNDETECTABLE_KEY_DESCRIPTION_REGEXP.test(description)
+    UNDETECTABLE_KEY_DESCRIPTION_REGEXP.test(description) ||
+    NUMERIC_KEYPAD_KEY_DESCRIPTION_REGEXP.test(description)
   )
+}
+const hasSequentialKeyCombinations = (app: string, description: string) => {
+  return app === 'Visual Studio Code' && / /.test(description)
 }

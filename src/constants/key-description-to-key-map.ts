@@ -46,14 +46,19 @@ const KEY_DESCRIPTION_TO_KEY_MAP: ReadonlyMap<string, string> = new Map([
   ['Return', 'Enter'],
   ['カンマ（,）', ','],
   ['ピリオド（.）', '.'],
-  ['↑', 'PageUp'],
-  ['↓', 'PageDown'],
+  ['↑', 'ArrowUp'],
+  ['↓', 'ArrowDown'],
+  ['→', 'ArrowRight'],
+  ['←', 'ArrowLeft'],
   ['fn', 'Fn'], // KeyboardEvent が発火しない。
   ['Forward Delete', 'Delete'], // Mac の場合は Forward Delete
   ['forward delete', 'Delete'], // Mac の場合は Forward Delete
   ['Command', 'Meta'],
   ['command', 'Meta'],
   ['⌘', 'Meta'],
+  ['⌥', 'Option'],
+  ['⌃', 'Control'],
+  ['⇧', 'Shift'],
   ['Option', 'Alt'],
   ['option', 'Alt'],
   ['shift', 'Shift'],

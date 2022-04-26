@@ -1,0 +1,170 @@
+id,app,os,category,category_original,action,action_original,keysDescription,Command id
+342,Visual Studio Code,macOS,Basic Editing,Basic Editing,Cut line (empty selection),Cut line (empty selection),⌘X,editor.action.clipboardCutAction
+343,Visual Studio Code,macOS,Basic Editing,Basic Editing,Copy line (empty selection),Copy line (empty selection),⌘C,editor.action.clipboardCopyAction
+344,Visual Studio Code,macOS,Basic Editing,Basic Editing,Paste,Paste,⌘V,editor.action.clipboardPasteAction
+345,Visual Studio Code,macOS,Basic Editing,Basic Editing,Delete Line,Delete Line,⇧⌘K,editor.action.deleteLines
+346,Visual Studio Code,macOS,Basic Editing,Basic Editing,Insert Line Below,Insert Line Below,⌘Enter,editor.action.insertLineAfter
+347,Visual Studio Code,macOS,Basic Editing,Basic Editing,Insert Line Above,Insert Line Above,⇧⌘Enter,editor.action.insertLineBefore
+348,Visual Studio Code,macOS,Basic Editing,Basic Editing,Move Line Down,Move Line Down,⌥↓,editor.action.moveLinesDownAction
+349,Visual Studio Code,macOS,Basic Editing,Basic Editing,Move Line Up,Move Line Up,⌥↑,editor.action.moveLinesUpAction
+350,Visual Studio Code,macOS,Basic Editing,Basic Editing,Copy Line Down,Copy Line Down,⇧⌥↓,editor.action.copyLinesDownAction
+351,Visual Studio Code,macOS,Basic Editing,Basic Editing,Copy Line Up,Copy Line Up,⇧⌥↑,editor.action.copyLinesUpAction
+352,Visual Studio Code,macOS,Basic Editing,Basic Editing,Undo,Undo,⌘Z,undo
+353,Visual Studio Code,macOS,Basic Editing,Basic Editing,Redo,Redo,⇧⌘Z,redo
+354,Visual Studio Code,macOS,Basic Editing,Basic Editing,Add Selection To Next Find Match,Add Selection To Next Find Match,⌘D,editor.action.addSelectionToNextFindMatch
+355,Visual Studio Code,macOS,Basic Editing,Basic Editing,Move Last Selection To Next Find Match,Move Last Selection To Next Find Match,⌘K ⌘D,editor.action.moveSelectionToNextFindMatch
+356,Visual Studio Code,macOS,Basic Editing,Basic Editing,Undo last cursor operation,Undo last cursor operation,⌘U,cursorUndo
+357,Visual Studio Code,macOS,Basic Editing,Basic Editing,Insert cursor at end of each line selected,Insert cursor at end of each line selected,⇧⌥I,editor.action.insertCursorAtEndOfEachLineSelected
+358,Visual Studio Code,macOS,Basic Editing,Basic Editing,Select all occurrences of current selection,Select all occurrences of current selection,⇧⌘L,editor.action.selectHighlights
+359,Visual Studio Code,macOS,Basic Editing,Basic Editing,Select all occurrences of current word,Select all occurrences of current word,⌘F2,editor.action.changeAll
+360,Visual Studio Code,macOS,Basic Editing,Basic Editing,Select current line,Select current line,⌘L,expandLineSelection
+361,Visual Studio Code,macOS,Basic Editing,Basic Editing,Insert Cursor Below,Insert Cursor Below,⌥⌘↓,editor.action.insertCursorBelow
+362,Visual Studio Code,macOS,Basic Editing,Basic Editing,Insert Cursor Above,Insert Cursor Above,⌥⌘↑,editor.action.insertCursorAbove
+363,Visual Studio Code,macOS,Basic Editing,Basic Editing,Jump to matching bracket,Jump to matching bracket,⇧⌘\,editor.action.jumpToBracket
+364,Visual Studio Code,macOS,Basic Editing,Basic Editing,Indent Line,Indent Line,⌘],editor.action.indentLines
+365,Visual Studio Code,macOS,Basic Editing,Basic Editing,Outdent Line,Outdent Line,⌘[,editor.action.outdentLines
+366,Visual Studio Code,macOS,Basic Editing,Basic Editing,Go to Beginning of Line,Go to Beginning of Line,Home,cursorHome
+367,Visual Studio Code,macOS,Basic Editing,Basic Editing,Go to End of Line,Go to End of Line,End,cursorEnd
+368,Visual Studio Code,macOS,Basic Editing,Basic Editing,Go to End of File,Go to End of File,⌘↓,cursorBottom
+369,Visual Studio Code,macOS,Basic Editing,Basic Editing,Go to Beginning of File,Go to Beginning of File,⌘↑,cursorTop
+370,Visual Studio Code,macOS,Basic Editing,Basic Editing,Scroll Line Down,Scroll Line Down,⌃PageDown,scrollLineDown
+371,Visual Studio Code,macOS,Basic Editing,Basic Editing,Scroll Line Up,Scroll Line Up,⌃PageUp,scrollLineUp
+372,Visual Studio Code,macOS,Basic Editing,Basic Editing,Scroll Page Down,Scroll Page Down,⌘PageDown,scrollPageDown
+373,Visual Studio Code,macOS,Basic Editing,Basic Editing,Scroll Page Up,Scroll Page Up,⌘PageUp,scrollPageUp
+374,Visual Studio Code,macOS,Basic Editing,Basic Editing,Fold (collapse) region,Fold (collapse) region,⌥⌘[,editor.fold
+375,Visual Studio Code,macOS,Basic Editing,Basic Editing,Unfold (uncollapse) region,Unfold (uncollapse) region,⌥⌘],editor.unfold
+376,Visual Studio Code,macOS,Basic Editing,Basic Editing,Fold (collapse) all subregions,Fold (collapse) all subregions,⌘K ⌘[,editor.foldRecursively
+377,Visual Studio Code,macOS,Basic Editing,Basic Editing,Unfold (uncollapse) all subregions,Unfold (uncollapse) all subregions,⌘K ⌘],editor.unfoldRecursively
+378,Visual Studio Code,macOS,Basic Editing,Basic Editing,Fold (collapse) all regions,Fold (collapse) all regions,⌘K ⌘0,editor.foldAll
+379,Visual Studio Code,macOS,Basic Editing,Basic Editing,Unfold (uncollapse) all regions,Unfold (uncollapse) all regions,⌘K ⌘J,editor.unfoldAll
+380,Visual Studio Code,macOS,Basic Editing,Basic Editing,Add Line Comment,Add Line Comment,⌘K ⌘C,editor.action.addCommentLine
+381,Visual Studio Code,macOS,Basic Editing,Basic Editing,Remove Line Comment,Remove Line Comment,⌘K ⌘U,editor.action.removeCommentLine
+382,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Line Comment,Toggle Line Comment,⌘/,editor.action.commentLine
+383,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Block Comment,Toggle Block Comment,⇧⌥A,editor.action.blockComment
+384,Visual Studio Code,macOS,Basic Editing,Basic Editing,Find,Find,⌘F,actions.find
+385,Visual Studio Code,macOS,Basic Editing,Basic Editing,Replace,Replace,⌥⌘F,editor.action.startFindReplaceAction
+386,Visual Studio Code,macOS,Basic Editing,Basic Editing,Find Next,Find Next,Enter,editor.action.nextMatchFindAction
+387,Visual Studio Code,macOS,Basic Editing,Basic Editing,Find Previous,Find Previous,⇧Enter,editor.action.previousMatchFindAction
+388,Visual Studio Code,macOS,Basic Editing,Basic Editing,Select All Occurrences of Find Match,Select All Occurrences of Find Match,⌥Enter,editor.action.selectAllMatches
+389,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Find Case Sensitive,Toggle Find Case Sensitive,⌥⌘C,toggleFindCaseSensitive
+390,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Find Regex,Toggle Find Regex,⌥⌘R,toggleFindRegex
+391,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Find Whole Word,Toggle Find Whole Word,⌥⌘W,toggleFindWholeWord
+392,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Use of Tab Key for Setting Focus,Toggle Use of Tab Key for Setting Focus,⌃⇧M,editor.action.toggleTabFocusMode
+393,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Render Whitespace,Toggle Render Whitespace,unassigned,toggleRenderWhitespace
+394,Visual Studio Code,macOS,Basic Editing,Basic Editing,Toggle Word Wrap,Toggle Word Wrap,⌥Z,editor.action.toggleWordWrap
+395,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Trigger Suggest,Trigger Suggest,⌃Space,editor.action.triggerSuggest
+396,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Trigger Parameter Hints,Trigger Parameter Hints,⇧⌘Space,editor.action.triggerParameterHints
+397,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Format Document,Format Document,⇧⌥F,editor.action.formatDocument
+398,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Format Selection,Format Selection,⌘K ⌘F,editor.action.formatSelection
+399,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Go to Definition,Go to Definition,F12,editor.action.revealDefinition
+400,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Show Hover,Show Hover,⌘K ⌘I,editor.action.showHover
+401,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Peek Definition,Peek Definition,⌥F12,editor.action.peekDefinition
+402,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Open Definition to the Side,Open Definition to the Side,⌘K F12,editor.action.revealDefinitionAside
+403,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Quick Fix,Quick Fix,⌘.,editor.action.quickFix
+404,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Go to References,Go to References,⇧F12,editor.action.goToReferences
+405,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Rename Symbol,Rename Symbol,F2,editor.action.rename
+406,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Replace with Next Value,Replace with Next Value,⇧⌘.,editor.action.inPlaceReplace.down
+407,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Replace with Previous Value,Replace with Previous Value,"⇧⌘,",editor.action.inPlaceReplace.up
+408,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Expand AST Selection,Expand AST Selection,⌃⇧⌘→,editor.action.smartSelect.expand
+409,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Shrink AST Selection,Shrink AST Selection,⌃⇧⌘←,editor.action.smartSelect.shrink
+410,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Trim Trailing Whitespace,Trim Trailing Whitespace,⌘K ⌘X,editor.action.trimTrailingWhitespace
+411,Visual Studio Code,macOS,Rich Languages Editing,Rich Languages Editing,Change Language Mode,Change Language Mode,⌘K M,workbench.action.editor.changeLanguageMode
+412,Visual Studio Code,macOS,Navigation,Navigation,Show All Symbols,Show All Symbols,⌘T,workbench.action.showAllSymbols
+413,Visual Studio Code,macOS,Navigation,Navigation,Go to Line...,Go to Line...,⌃G,workbench.action.gotoLine
+414,Visual Studio Code,macOS,Navigation,Navigation,"Go to File..., Quick Open","Go to File..., Quick Open",⌘P,workbench.action.quickOpen
+415,Visual Studio Code,macOS,Navigation,Navigation,Go to Symbol...,Go to Symbol...,⇧⌘O,workbench.action.gotoSymbol
+416,Visual Studio Code,macOS,Navigation,Navigation,Show Problems,Show Problems,⇧⌘M,workbench.actions.view.problems
+417,Visual Studio Code,macOS,Navigation,Navigation,Go to Next Error or Warning,Go to Next Error or Warning,F8,editor.action.marker.nextInFiles
+418,Visual Studio Code,macOS,Navigation,Navigation,Go to Previous Error or Warning,Go to Previous Error or Warning,⇧F8,editor.action.marker.prevInFiles
+419,Visual Studio Code,macOS,Navigation,Navigation,Show All Commands,Show All Commands,⇧⌘P or F1,workbench.action.showCommands
+420,Visual Studio Code,macOS,Navigation,Navigation,Navigate Editor Group History,Navigate Editor Group History,⌃Tab,workbench.action.quickOpenPreviousRecentlyUsedEditorInGroup
+421,Visual Studio Code,macOS,Navigation,Navigation,Go Back,Go Back,⌃-,workbench.action.navigateBack
+422,Visual Studio Code,macOS,Navigation,Navigation,Go back in Quick Input,Go back in Quick Input,⌃-,workbench.action.quickInputBack
+423,Visual Studio Code,macOS,Navigation,Navigation,Go Forward,Go Forward,⌃⇧-,workbench.action.navigateForward
+424,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,New Window,New Window,⇧⌘N,workbench.action.newWindow
+425,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Close Window,Close Window,⌘W,workbench.action.closeWindow
+426,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Close Editor,Close Editor,⌘W,workbench.action.closeActiveEditor
+427,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Close Folder,Close Folder,⌘K F,workbench.action.closeFolder
+428,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Cycle Between Editor Groups,Cycle Between Editor Groups,unassigned,workbench.action.navigateEditorGroups
+429,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Split Editor,Split Editor,⌘\,workbench.action.splitEditor
+430,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Focus into First Editor Group,Focus into First Editor Group,⌘1,workbench.action.focusFirstEditorGroup
+431,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Focus into Second Editor Group,Focus into Second Editor Group,⌘2,workbench.action.focusSecondEditorGroup
+432,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Focus into Third Editor Group,Focus into Third Editor Group,⌘3,workbench.action.focusThirdEditorGroup
+433,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Focus into Editor Group on the Left,Focus into Editor Group on the Left,unassigned,workbench.action.focusPreviousGroup
+434,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Focus into Editor Group on the Right,Focus into Editor Group on the Right,unassigned,workbench.action.focusNextGroup
+435,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Editor Left,Move Editor Left,⌘K ⇧⌘←,workbench.action.moveEditorLeftInGroup
+436,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Editor Right,Move Editor Right,⌘K ⇧⌘→,workbench.action.moveEditorRightInGroup
+437,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Active Editor Group Left,Move Active Editor Group Left,⌘K ←,workbench.action.moveActiveEditorGroupLeft
+438,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Active Editor Group Right,Move Active Editor Group Right,⌘K →,workbench.action.moveActiveEditorGroupRight
+439,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Editor into Next Group,Move Editor into Next Group,⌃⌘→,workbench.action.moveEditorToNextGroup
+440,Visual Studio Code,macOS,Editor/Window Management,Editor/Window Management,Move Editor into Previous Group,Move Editor into Previous Group,⌃⌘←,workbench.action.moveEditorToPreviousGroup
+441,Visual Studio Code,macOS,File Management,File Management,New File,New File,⌘N,workbench.action.files.newUntitledFile
+442,Visual Studio Code,macOS,File Management,File Management,Open File...,Open File...,⌘O,workbench.action.files.openFile
+443,Visual Studio Code,macOS,File Management,File Management,Save,Save,⌘S,workbench.action.files.save
+444,Visual Studio Code,macOS,File Management,File Management,Save All,Save All,⌥⌘S,saveAll
+445,Visual Studio Code,macOS,File Management,File Management,Save As...,Save As...,⇧⌘S,workbench.action.files.saveAs
+446,Visual Studio Code,macOS,File Management,File Management,Close,Close,⌘W,workbench.action.closeActiveEditor
+447,Visual Studio Code,macOS,File Management,File Management,Close Others,Close Others,⌥⌘T,workbench.action.closeOtherEditors
+448,Visual Studio Code,macOS,File Management,File Management,Close Group,Close Group,⌘K W,workbench.action.closeEditorsInGroup
+449,Visual Studio Code,macOS,File Management,File Management,Close Other Groups,Close Other Groups,unassigned,workbench.action.closeEditorsInOtherGroups
+450,Visual Studio Code,macOS,File Management,File Management,Close Group to Left,Close Group to Left,unassigned,workbench.action.closeEditorsToTheLeft
+451,Visual Studio Code,macOS,File Management,File Management,Close Group to Right,Close Group to Right,unassigned,workbench.action.closeEditorsToTheRight
+452,Visual Studio Code,macOS,File Management,File Management,Close All,Close All,⌘K ⌘W,workbench.action.closeAllEditors
+453,Visual Studio Code,macOS,File Management,File Management,Reopen Closed Editor,Reopen Closed Editor,⇧⌘T,workbench.action.reopenClosedEditor
+454,Visual Studio Code,macOS,File Management,File Management,Keep Open,Keep Open,⌘K Enter,workbench.action.keepEditor
+455,Visual Studio Code,macOS,File Management,File Management,Copy Path of Active File,Copy Path of Active File,⌘K P,workbench.action.files.copyPathOfActiveFile
+456,Visual Studio Code,macOS,File Management,File Management,Reveal Active File in Windows,Reveal Active File in Windows,⌘K R,workbench.action.files.revealActiveFileInWindows
+457,Visual Studio Code,macOS,File Management,File Management,Show Opened File in New Window,Show Opened File in New Window,⌘K O,workbench.action.files.showOpenedFileInNewWindow
+458,Visual Studio Code,macOS,File Management,File Management,Compare Opened File With,Compare Opened File With,unassigned,workbench.files.action.compareFileWith
+459,Visual Studio Code,macOS,Display,Display,Toggle Full Screen,Toggle Full Screen,⌃⌘F,workbench.action.toggleFullScreen
+460,Visual Studio Code,macOS,Display,Display,Toggle Zen Mode,Toggle Zen Mode,⌘K Z,workbench.action.toggleZenMode
+461,Visual Studio Code,macOS,Display,Display,Leave Zen Mode,Leave Zen Mode,Escape Escape,workbench.action.exitZenMode
+462,Visual Studio Code,macOS,Display,Display,Zoom in,Zoom in,⌘=,workbench.action.zoomIn
+463,Visual Studio Code,macOS,Display,Display,Zoom out,Zoom out,⌘-,workbench.action.zoomOut
+464,Visual Studio Code,macOS,Display,Display,Reset Zoom,Reset Zoom,⌘Numpad0,workbench.action.zoomReset
+465,Visual Studio Code,macOS,Display,Display,Toggle Sidebar Visibility,Toggle Sidebar Visibility,⌘B,workbench.action.toggleSidebarVisibility
+466,Visual Studio Code,macOS,Display,Display,Show Explorer / Toggle Focus,Show Explorer / Toggle Focus,⇧⌘E,workbench.view.explorer
+467,Visual Studio Code,macOS,Display,Display,Show Search,Show Search,⇧⌘F,workbench.view.search
+468,Visual Studio Code,macOS,Display,Display,Show Source Control,Show Source Control,⌃⇧G,workbench.view.scm
+469,Visual Studio Code,macOS,Display,Display,Show Run,Show Run,⇧⌘D,workbench.view.debug
+470,Visual Studio Code,macOS,Display,Display,Show Extensions,Show Extensions,⇧⌘X,workbench.view.extensions
+471,Visual Studio Code,macOS,Display,Display,Show Output,Show Output,⇧⌘U,workbench.action.output.toggleOutput
+472,Visual Studio Code,macOS,Display,Display,Quick Open View,Quick Open View,⌃Q,workbench.action.quickOpenView
+473,Visual Studio Code,macOS,Display,Display,Open New Command Prompt,Open New Command Prompt,⇧⌘C,workbench.action.terminal.openNativeConsole
+474,Visual Studio Code,macOS,Display,Display,Toggle Markdown Preview,Toggle Markdown Preview,⇧⌘V,markdown.showPreview
+475,Visual Studio Code,macOS,Display,Display,Open Preview to the Side,Open Preview to the Side,⌘K V,markdown.showPreviewToSide
+476,Visual Studio Code,macOS,Display,Display,Toggle Integrated Terminal,Toggle Integrated Terminal,⌃`,workbench.action.terminal.toggleTerminal
+477,Visual Studio Code,macOS,Search,Search,Show Search,Show Search,⇧⌘F,workbench.view.search
+478,Visual Studio Code,macOS,Search,Search,Replace in Files,Replace in Files,⇧⌘H,workbench.action.replaceInFiles
+479,Visual Studio Code,macOS,Search,Search,Toggle Match Case,Toggle Match Case,⌥⌘C,toggleSearchCaseSensitive
+480,Visual Studio Code,macOS,Search,Search,Toggle Match Whole Word,Toggle Match Whole Word,⌥⌘W,toggleSearchWholeWord
+481,Visual Studio Code,macOS,Search,Search,Toggle Use Regular Expression,Toggle Use Regular Expression,⌥⌘R,toggleSearchRegex
+482,Visual Studio Code,macOS,Search,Search,Toggle Search Details,Toggle Search Details,⇧⌘J,workbench.action.search.toggleQueryDetails
+483,Visual Studio Code,macOS,Search,Search,Focus Next Search Result,Focus Next Search Result,F4,search.action.focusNextSearchResult
+484,Visual Studio Code,macOS,Search,Search,Focus Previous Search Result,Focus Previous Search Result,⇧F4,search.action.focusPreviousSearchResult
+485,Visual Studio Code,macOS,Search,Search,Show Next Search Term,Show Next Search Term,↓,history.showNext
+486,Visual Studio Code,macOS,Search,Search,Show Previous Search Term,Show Previous Search Term,↑,history.showPrevious
+487,Visual Studio Code,macOS,Search Editor,Search Editor,Open Results In Editor,Open Results In Editor,⌘Enter,search.action.openInEditor
+488,Visual Studio Code,macOS,Search Editor,Search Editor,Focus Search Editor Input,Focus Search Editor Input,Escape,search.action.focusQueryEditorWidget
+489,Visual Studio Code,macOS,Search Editor,Search Editor,Search Again,Search Again,⇧⌘R,rerunSearchEditorSearch
+490,Visual Studio Code,macOS,Search Editor,Search Editor,Delete File Results,Delete File Results,⇧⌘Backspace,search.searchEditor.action.deleteFileResults
+491,Visual Studio Code,macOS,Preferences,Preferences,Open Settings,Open Settings,"⌘,",workbench.action.openSettings
+492,Visual Studio Code,macOS,Preferences,Preferences,Open Workspace Settings,Open Workspace Settings,unassigned,workbench.action.openWorkspaceSettings
+493,Visual Studio Code,macOS,Preferences,Preferences,Open Keyboard Shortcuts,Open Keyboard Shortcuts,⌘K ⌘S,workbench.action.openGlobalKeybindings
+494,Visual Studio Code,macOS,Preferences,Preferences,Open User Snippets,Open User Snippets,unassigned,workbench.action.openSnippets
+495,Visual Studio Code,macOS,Preferences,Preferences,Select Color Theme,Select Color Theme,⌘K ⌘T,workbench.action.selectTheme
+496,Visual Studio Code,macOS,Preferences,Preferences,Configure Display Language,Configure Display Language,unassigned,workbench.action.configureLocale
+497,Visual Studio Code,macOS,Debug,Debug,Toggle Breakpoint,Toggle Breakpoint,F9,editor.debug.action.toggleBreakpoint
+498,Visual Studio Code,macOS,Debug,Debug,Start,Start,F5,workbench.action.debug.start
+499,Visual Studio Code,macOS,Debug,Debug,Continue,Continue,F5,workbench.action.debug.continue
+500,Visual Studio Code,macOS,Debug,Debug,Start (without debugging),Start (without debugging),⌃F5,workbench.action.debug.run
+501,Visual Studio Code,macOS,Debug,Debug,Pause,Pause,F6,workbench.action.debug.pause
+502,Visual Studio Code,macOS,Debug,Debug,Step Into,Step Into,F11,workbench.action.debug.stepInto
+503,Visual Studio Code,macOS,Tasks,Tasks,Run Build Task,Run Build Task,⇧⌘B,workbench.action.tasks.build
+504,Visual Studio Code,macOS,Tasks,Tasks,Run Test Task,Run Test Task,unassigned,workbench.action.tasks.test
+505,Visual Studio Code,macOS,Extensions,Extensions,Install Extension,Install Extension,unassigned,workbench.extensions.action.installExtension
+506,Visual Studio Code,macOS,Extensions,Extensions,Show Installed Extensions,Show Installed Extensions,unassigned,workbench.extensions.action.showInstalledExtensions
+507,Visual Studio Code,macOS,Extensions,Extensions,Show Outdated Extensions,Show Outdated Extensions,unassigned,workbench.extensions.action.listOutdatedExtensions
+508,Visual Studio Code,macOS,Extensions,Extensions,Show Recommended Extensions,Show Recommended Extensions,unassigned,workbench.extensions.action.showRecommendedExtensions
+509,Visual Studio Code,macOS,Extensions,Extensions,Show Popular Extensions,Show Popular Extensions,unassigned,workbench.extensions.action.showPopularExtensions
+510,Visual Studio Code,macOS,Extensions,Extensions,Update All Extensions,Update All Extensions,unassigned,workbench.extensions.action.updateAllExtensions

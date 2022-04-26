@@ -3,6 +3,7 @@ import { KEY_DESCRIPTION_INCLUDING_DENY_LIST_REGEXP } from '@/constants/key-desc
 import KEY_DESCRIPTION_TO_KEY_MAP from '@/constants/key-description-to-key-map'
 import KEY_REGEXP, {
   DENY_LIST_OF_KEY_REGEXP,
+  NUMERIC_KEYPAD_KEY_REGEXP,
   UNDETECTABLE_KEY_REGEXP,
 } from '@/constants/key-regexp'
 import KEY_TO_ANNOTATION_MAP from '@/constants/key-to-annotation-map'
@@ -19,6 +20,10 @@ export default class Keyboard {
 
   static isUndetectableKey(word: string) {
     return UNDETECTABLE_KEY_REGEXP.test(word)
+  }
+
+  static isNumericKeypadKey(word: string) {
+    return NUMERIC_KEYPAD_KEY_REGEXP.test(word)
   }
 
   static hasSymbol(key: string) {

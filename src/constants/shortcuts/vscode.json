@@ -1,0 +1,3180 @@
+[
+  {
+    "action": "Cut line (empty selection)",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "342",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "x",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘X",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Copy line (empty selection)",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "343",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "c",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘C",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Paste",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "344",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "v",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘V",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Delete Line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "345",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘K",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Insert Line Below",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "346",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Insert Line Above",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "347",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Line Down",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "348",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowDown",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥↓",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Line Up",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "349",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowUp",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥↑",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Copy Line Down",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "350",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowDown",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌥↓",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Copy Line Up",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "351",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowUp",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌥↑",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Undo",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "352",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "z",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘Z",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Redo",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "353",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "z",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘Z",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Add Selection To Next Find Match",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "354",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "d",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘D",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Last Selection To Next Find Match",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "355",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘D",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Undo last cursor operation",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "356",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "u",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘U",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Insert cursor at end of each line selected",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "357",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "i",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌥I",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Select all occurrences of current selection",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "358",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "l",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘L",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Select all occurrences of current word",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "359",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F2",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘F2",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Select current line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "360",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "l",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘L",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Insert Cursor Below",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "361",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowDown",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘↓",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Insert Cursor Above",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "362",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "ArrowUp",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘↑",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Jump to matching bracket",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "363",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "\\",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘\\",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasModifiedKey"
+  },
+  {
+    "action": "Indent Line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "364",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "]",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘]",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Outdent Line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "365",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "[",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘[",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Beginning of Line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "366",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Home",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "Home",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to End of Line",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "367",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "End",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "End",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to End of File",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "368",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "ArrowDown",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘↓",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Beginning of File",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "369",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "ArrowUp",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘↑",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Scroll Line Down",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "370",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "PageDown",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃PageDown",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Scroll Line Up",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "371",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "PageUp",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃PageUp",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Scroll Page Down",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "372",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "PageDown",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘PageDown",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Scroll Page Up",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "373",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "PageUp",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘PageUp",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Fold (collapse) region",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "374",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "[",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘[",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Unfold (uncollapse) region",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "375",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "]",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘]",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Fold (collapse) all subregions",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "376",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘[",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Unfold (uncollapse) all subregions",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "377",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘]",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Fold (collapse) all regions",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "378",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘0",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Unfold (uncollapse) all regions",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "379",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘J",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Add Line Comment",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "380",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘C",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Remove Line Comment",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "381",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘U",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Line Comment",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "382",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "/",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘/",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Block Comment",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "383",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "a",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌥A",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Find",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "384",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "f",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Replace",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "385",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "f",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Find Next",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "386",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Find Previous",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "387",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Select All Occurrences of Find Match",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "388",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Find Case Sensitive",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "389",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "c",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘C",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Find Regex",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "390",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "r",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘R",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Find Whole Word",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "391",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "w",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Use of Tab Key for Setting Focus",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "392",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "m",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌃⇧M",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Word Wrap",
+    "app": "Visual Studio Code",
+    "category": "Basic Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "394",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "z",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥Z",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Trigger Suggest",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "395",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "Space",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃Space",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasDeniedKeyCombination"
+  },
+  {
+    "action": "Trigger Parameter Hints",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "396",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Space",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘Space",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Format Document",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "397",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "f",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌥F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Format Selection",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "398",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Definition",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "399",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F12",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F12",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Hover",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "400",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘I",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Peek Definition",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "401",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "F12",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥F12",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open Definition to the Side",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "402",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K F12",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Quick Fix",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "403",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": ".",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘.",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to References",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "404",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F12",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧F12",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Rename Symbol",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "405",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F2",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F2",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Replace with Next Value",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "406",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": ".",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘.",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Replace with Previous Value",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "407",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": ",",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘,",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Expand AST Selection",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "408",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "ArrowRight",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌃⇧⌘→",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Shrink AST Selection",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": false,
+    "id": "409",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "ArrowLeft",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌃⇧⌘←",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Trim Trailing Whitespace",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "410",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘X",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Change Language Mode",
+    "app": "Visual Studio Code",
+    "category": "Rich Languages Editing",
+    "hasSequentialKeyCombinations": true,
+    "id": "411",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K M",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show All Symbols",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "412",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "t",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘T",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Line...",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "413",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "g",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃G",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to File..., Quick Open",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "414",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "p",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘P",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Symbol...",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "415",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "o",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘O",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Problems",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "416",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "m",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘M",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Next Error or Warning",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "417",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F8",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F8",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go to Previous Error or Warning",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "418",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F8",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧F8",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show All Commands",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": true,
+    "id": "419",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "p",
+        "metaKey": true,
+        "shiftKey": true
+      },
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F1",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⇧⌘P or F1",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Navigate Editor Group History",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "420",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "Tab",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃Tab",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go Back",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "421",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "-",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃-",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go back in Quick Input",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "422",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "-",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃-",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Go Forward",
+    "app": "Visual Studio Code",
+    "category": "Navigation",
+    "hasSequentialKeyCombinations": false,
+    "id": "423",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "-",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌃⇧-",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "New Window",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "424",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "n",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘N",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close Window",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "425",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "w",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close Editor",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "426",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "w",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close Folder",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "427",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Split Editor",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "429",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "\\",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘\\",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasModifiedKey"
+  },
+  {
+    "action": "Focus into First Editor Group",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "430",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "1",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘1",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Focus into Second Editor Group",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "431",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "2",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘2",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Focus into Third Editor Group",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "432",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "3",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘3",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Editor Left",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "435",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌘K ⇧⌘←",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Editor Right",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "436",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌘K ⇧⌘→",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Active Editor Group Left",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "437",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ←",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Active Editor Group Right",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "438",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K →",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Editor into Next Group",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "439",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "ArrowRight",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃⌘→",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Move Editor into Previous Group",
+    "app": "Visual Studio Code",
+    "category": "Editor/Window Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "440",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "ArrowLeft",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃⌘←",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "New File",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "441",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "n",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘N",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open File...",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "442",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "o",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘O",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Save",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "443",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "s",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘S",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Save All",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "444",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "s",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘S",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Save As...",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "445",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "s",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘S",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "446",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "w",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close Others",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "447",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "t",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘T",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close Group",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "448",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Close All",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "452",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Reopen Closed Editor",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": false,
+    "id": "453",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "t",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘T",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Keep Open",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "454",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Copy Path of Active File",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "455",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K P",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Reveal Active File in Windows",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "456",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K R",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Opened File in New Window",
+    "app": "Visual Studio Code",
+    "category": "File Management",
+    "hasSequentialKeyCombinations": true,
+    "id": "457",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K O",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Full Screen",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "459",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "f",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Zen Mode",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": true,
+    "id": "460",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K Z",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Leave Zen Mode",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": true,
+    "id": "461",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Escape",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "Escape Escape",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Zoom in",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "462",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "=",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘=",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasModifiedKey"
+  },
+  {
+    "action": "Zoom out",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "463",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "-",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘-",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Reset Zoom",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "464",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": null,
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘Numpad0",
+    "needsFillInBlankMode": true,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Sidebar Visibility",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "465",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "b",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘B",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Explorer / Toggle Focus",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "466",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "e",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘E",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Search",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "467",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "f",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Source Control",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "468",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "g",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⌃⇧G",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Run",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "469",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "d",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘D",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Extensions",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "470",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "x",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘X",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Output",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "471",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "u",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘U",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Quick Open View",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "472",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "q",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃Q",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open New Command Prompt",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "473",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "c",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘C",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Markdown Preview",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "474",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "v",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘V",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open Preview to the Side",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": true,
+    "id": "475",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K V",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Integrated Terminal",
+    "app": "Visual Studio Code",
+    "category": "Display",
+    "hasSequentialKeyCombinations": false,
+    "id": "476",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "`",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃`",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasModifiedKey"
+  },
+  {
+    "action": "Show Search",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "477",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "f",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘F",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Replace in Files",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "478",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "h",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘H",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Match Case",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "479",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "c",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘C",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Match Whole Word",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "480",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "w",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘W",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Use Regular Expression",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "481",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": true,
+        "ctrlKey": false,
+        "key": "r",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌥⌘R",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Search Details",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "482",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "j",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘J",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Focus Next Search Result",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "483",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F4",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F4",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Focus Previous Search Result",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "484",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F4",
+        "metaKey": false,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧F4",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Next Search Term",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "485",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "ArrowDown",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "↓",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Show Previous Search Term",
+    "app": "Visual Studio Code",
+    "category": "Search",
+    "hasSequentialKeyCombinations": false,
+    "id": "486",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "ArrowUp",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "↑",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open Results In Editor",
+    "app": "Visual Studio Code",
+    "category": "Search Editor",
+    "hasSequentialKeyCombinations": false,
+    "id": "487",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Enter",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘Enter",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Focus Search Editor Input",
+    "app": "Visual Studio Code",
+    "category": "Search Editor",
+    "hasSequentialKeyCombinations": false,
+    "id": "488",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Escape",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "Escape",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Search Again",
+    "app": "Visual Studio Code",
+    "category": "Search Editor",
+    "hasSequentialKeyCombinations": false,
+    "id": "489",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "r",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘R",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Delete File Results",
+    "app": "Visual Studio Code",
+    "category": "Search Editor",
+    "hasSequentialKeyCombinations": false,
+    "id": "490",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "Backspace",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘Backspace",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open Settings",
+    "app": "Visual Studio Code",
+    "category": "Preferences",
+    "hasSequentialKeyCombinations": false,
+    "id": "491",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": ",",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘,",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Open Keyboard Shortcuts",
+    "app": "Visual Studio Code",
+    "category": "Preferences",
+    "hasSequentialKeyCombinations": true,
+    "id": "493",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘S",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Select Color Theme",
+    "app": "Visual Studio Code",
+    "category": "Preferences",
+    "hasSequentialKeyCombinations": true,
+    "id": "495",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "k",
+        "metaKey": true,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌘K ⌘T",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Toggle Breakpoint",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "497",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F9",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F9",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Start",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "498",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F5",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F5",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Continue",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "499",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F5",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F5",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Start (without debugging)",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "500",
+    "isAvailable": false,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": true,
+        "key": "F5",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "⌃F5",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": "hasDeniedKeyCombination"
+  },
+  {
+    "action": "Pause",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "501",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F6",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F6",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Step Into",
+    "app": "Visual Studio Code",
+    "category": "Debug",
+    "hasSequentialKeyCombinations": false,
+    "id": "502",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "F11",
+        "metaKey": false,
+        "shiftKey": false
+      }
+    ],
+    "keysDescription": "F11",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  },
+  {
+    "action": "Run Build Task",
+    "app": "Visual Studio Code",
+    "category": "Tasks",
+    "hasSequentialKeyCombinations": false,
+    "id": "503",
+    "isAvailable": true,
+    "keyCombinations": [
+      {
+        "altKey": false,
+        "ctrlKey": false,
+        "key": "b",
+        "metaKey": true,
+        "shiftKey": true
+      }
+    ],
+    "keysDescription": "⇧⌘B",
+    "needsFillInBlankMode": false,
+    "os": "macOS",
+    "unavailableReason": null
+  }
+]

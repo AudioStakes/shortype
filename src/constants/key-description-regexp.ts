@@ -24,11 +24,15 @@ const keyDescriptionExcludingModifier = [
   'スラッシュ（\\/）',
   '[S|s]pace',
   'ティルダ記号（~）',
+  'Backspace',
   'page down',
   'Page Down',
+  'PageDown',
   '疑問符（\\?）',
   'page up',
   'Page Up',
+  'PageUp',
+  'Numpad[0-9]',
   'ピリオド（.）',
   'カンマ（,）',
   '音量を上げる',
@@ -41,6 +45,7 @@ const keyDescriptionExcludingModifier = [
   'delete',
   'Delete',
   '電源ボタン',
+  'Enter',
   'enter',
   'Home',
   'home',
@@ -59,6 +64,9 @@ const keyDescriptionExcludingModifier = [
   '↑',
   '↓',
   '\\[|\\]',
+  '\\\\',
+  '/',
+  '.',
   '[0-9A-Za-z,]',
 ]
 export const KEY_DESCRIPTION_EXCLUDING_MODIFIER_REGEXP = new RegExp(
@@ -81,12 +89,13 @@ export const UNDETECTABLE_KEY_DESCRIPTION_REGEXP = new RegExp(
   'g'
 )
 
+export const NUMERIC_KEYPAD_KEY_DESCRIPTION_REGEXP = /Numpad[0-9]/
 export const FUNCTION_KEY_DESCRIPTION_REGEXP = /Fn|fn/
 
-export const ALT_DESCRIPTION_REGEXP = /Option|option/
-export const CTRL_DESCRIPTION_REGEXP = /Control|Ctrl|control|ctrl/
+export const ALT_DESCRIPTION_REGEXP = /Option|option|⌥/
+export const CTRL_DESCRIPTION_REGEXP = /Control|Ctrl|control|ctrl|⌃/
 export const META_DESCRIPTION_REGEXP = /⌘|Command|command/
-export const SHIFT_DESCRIPTION_REGEXP = /Shift|shift/
+export const SHIFT_DESCRIPTION_REGEXP = /Shift|shift|⇧/
 
 export const MODIFIER_KEY_DESCRIPTION_REGEXP = new RegExp(
   ALT_DESCRIPTION_REGEXP.source +

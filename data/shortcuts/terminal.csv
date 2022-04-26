@@ -89,8 +89,8 @@ id,app,os,category,action,keysDescription
 165,Terminal,macOS,その他のショートカット,検索コマンド履歴を逆順にする,Control＋R
 166,Terminal,macOS,その他のショートカット,「マウスレポーティングを許可」オプションを切り替える,Command＋R
 167,Terminal,macOS,その他のショートカット,「メタキーとしてOptionキーを使用」オプションを切り替える,Command＋Option＋O
-168,Terminal,macOS,その他のショートカット,代替スクリーンを表示する,Shift＋Command＋ ↓
-169,Terminal,macOS,その他のショートカット,代替スクリーンを非表示にする,Shift＋Command＋ ↑
+168,Terminal,macOS,その他のショートカット,代替スクリーンを表示する,Shift＋Command＋PageDown
+169,Terminal,macOS,その他のショートカット,代替スクリーンを非表示にする,Shift＋Command＋PageUp
 170,Terminal,macOS,その他のショートカット,選択部分のmanページを開く,Control＋Shift＋Command＋疑問符（?）
 171,Terminal,macOS,その他のショートカット,選択部分をmanページインデックスで検索する,Control＋Option＋Command＋スラッシュ（/）
 172,Terminal,macOS,その他のショートカット,ディレクトリ名またはファイル名を補完する,コマンドラインで、1つ以上の文字を入力してから、Tabキーを押す

@@ -379,7 +379,7 @@ const additionalKeys = [
 ]
 const ADDITIONAL_KEY_REGEXP = new RegExp(additionalKeys.join('|'))
 
-const missingKeys = ['\\[', '\\]', ';', ':', '/', '.', ','] // key として存在するけれど MDN には載っていない
+const missingKeys = ['\\[', '\\]', ';', ':', '/', '.', ',', 'Numpad[0-9]'] // key として存在するけれど MDN には載っていない
 const MISSING_KEY_REGEXP = new RegExp(missingKeys.join('|'))
 
 // KeyboardEvent が発火しないため検出できない key
@@ -395,6 +395,8 @@ const undetectableKeys = [
   'Power',
 ]
 export const UNDETECTABLE_KEY_REGEXP = new RegExp(undetectableKeys.join('|'))
+
+export const NUMERIC_KEYPAD_KEY_REGEXP = /Numpad[0-9]/
 
 export const FUNCTION_KEY_REGEXP = /Fn/
 

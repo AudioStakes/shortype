@@ -98,6 +98,13 @@ export const DENY_LIST_OF_KEY_COMBINATION = [
     shiftKey: false,
     key: 'ArrowDown',
   },
+  {
+    altKey: false,
+    ctrlKey: true,
+    metaKey: false,
+    shiftKey: false,
+    key: 'Space',
+  },
 ] as const
 
 export const KEY_COMBINATIONS_ONLY_AVAILABLE_IN_FULL_SCREEN_MODE = [
@@ -184,5 +191,19 @@ export const KEY_COMBINATIONS_ONLY_AVAILABLE_IN_FULL_SCREEN_MODE = [
     metaKey: false,
     shiftKey: true,
     key: 'ArrowDown',
+  },
+  {
+    altKey: false,
+    ctrlKey: true,
+    metaKey: false,
+    shiftKey: false,
+    key: 'PageUp',
+  },
+  {
+    altKey: false,
+    ctrlKey: true,
+    metaKey: false,
+    shiftKey: false,
+    key: 'PageDown',
   },
 ] as const

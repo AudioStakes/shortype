@@ -159,7 +159,11 @@ const gameStore = (shortcuts?: Shortcut[]) => {
     return Keyboard.splitByKeyDescription(state.shortcut.keysDescription)
       .map((word) => Keyboard.keyOfKeyDescription(word) ?? word)
       .map((word) => {
-        if (Keyboard.isKey(word) && !Keyboard.isUndetectableKey(word)) {
+        if (
+          Keyboard.isKey(word) &&
+          !Keyboard.isUndetectableKey(word) &&
+          !Keyboard.isNumericKeypadKey(word)
+        ) {
           return pressedKeys.shift() ?? ''
         } else {
           return word

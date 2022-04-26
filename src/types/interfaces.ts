@@ -29,4 +29,5 @@ export interface Shortcut extends ShortcutDescription {
   isAvailable: boolean
   unavailableReason: string | null
   needsFillInBlankMode: boolean
+  hasSequentialKeyCombinations: boolean
 }

@@ -1835,7 +1835,7 @@
         "shiftKey": true
       }
     ],
-    "keysDescription": "Shift＋Command＋ ↓",
+    "keysDescription": "Shift＋Command＋PageDown",
     "needsFillInBlankMode": false,
     "os": "macOS",
     "unavailableReason": null
@@ -1855,7 +1855,7 @@
         "shiftKey": true
       }
     ],
-    "keysDescription": "Shift＋Command＋ ↑",
+    "keysDescription": "Shift＋Command＋PageUp",
     "needsFillInBlankMode": false,
     "os": "macOS",
     "unavailableReason": null
