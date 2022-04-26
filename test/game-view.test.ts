@@ -178,12 +178,12 @@ test('restore removed shortcut keys when the restore button is clicked', async (
   getByText('最後のタブに移動する')
 })
 
-test('save a record of answered correctly when the correct key is pressed', () => {
+test('save a record of answered correctly when the correct key is pressed', async () => {
   const { getByText } = renderGameView()
 
   getByText('最後のタブに移動する')
 
-  userEvent.keyboard('{Meta>}{9}')
+  await userEvent.keyboard('{Meta>}{9}')
 
   expect(
     new Map(Object.entries(LocalStorage.get(ANSWERED_HISTORY_KEY))).get(
@@ -192,12 +192,12 @@ test('save a record of answered correctly when the correct key is pressed', () =
   ).toStrictEqual([true])
 })
 
-test('save a record of answered incorrectly when the incorrect key is pressed', () => {
+test('save a record of answered incorrectly when the incorrect key is pressed', async () => {
   const { getByText } = renderGameView()
 
   getByText('最後のタブに移動する')
 
-  userEvent.keyboard('{Meta>}{A}')
+  await userEvent.keyboard('{Meta>}{A}')
 
   expect(
     new Map(Object.entries(LocalStorage.get(ANSWERED_HISTORY_KEY))).get(
@@ -378,11 +378,11 @@ test('present options for self-scoring when the c key is pressed for the unsuppo
   getByText('不正解だった')
 })
 
-test('save a record of answered correctly when mark self as correct for the unsupported shortcut key', () => {
+test('save a record of answered correctly when mark self as correct for the unsupported shortcut key', async () => {
   renderGameView({ shortcuts: unsupportedShortcuts })
 
-  userEvent.keyboard('{C}')
-  userEvent.keyboard('{Y}')
+  await userEvent.keyboard('{C}')
+  await userEvent.keyboard('{Y}')
 
   expect(
     new Map(Object.entries(LocalStorage.get(ANSWERED_HISTORY_KEY))).get(
@@ -391,11 +391,11 @@ test('save a record of answered correctly when mark self as correct for the unsu
   ).toStrictEqual([true])
 })
 
-test('save a record of answered wrongly when mark self as wrong for the unsupported shortcut key', () => {
+test('save a record of answered wrongly when mark self as wrong for the unsupported shortcut key', async () => {
   renderGameView({ shortcuts: unsupportedShortcuts })
 
-  userEvent.keyboard('{C}')
-  userEvent.keyboard('{N}')
+  await userEvent.keyboard('{C}')
+  await userEvent.keyboard('{N}')
 
   expect(
     new Map(Object.entries(LocalStorage.get(ANSWERED_HISTORY_KEY))).get(

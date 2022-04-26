@@ -38,9 +38,14 @@ test("doesn't show an unsupported message when a client is unsupported", async (
 })
 
 test('show the modal to select a tool when the tool button on the header is pressed', async () => {
+  const user = userEvent.setup()
   const { getByText } = render(App)
 
-  await userEvent.click(screen.getByText('ツールを選ぶ'))
+  // await user.click(screen.getByText('ツールを選ぶ'))
+  await user.pointer([
+    // { target: screen.getByText('ツールを選ぶ') },
+    { keys: '[MouseLeft]', target: screen.getByText('ツールを選ぶ') },
+  ])
 
   getByText('ツールを選んでください')
 })
