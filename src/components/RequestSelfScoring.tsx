@@ -4,7 +4,7 @@ import GameKey from '@/stores/game-key'
 import { useStrictContext } from '@/utils/use-strict-context'
 
 export default function RequestSelfScoring() {
-  const { state } = useStrictContext(GameKey, 'GameKey')
+  const { snapshot: state } = useStrictContext(GameKey, 'GameKey')
 
   return !state.isShowCorrectKeyPressed ? (
     <div>

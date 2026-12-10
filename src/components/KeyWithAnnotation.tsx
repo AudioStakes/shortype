@@ -2,7 +2,7 @@ import { useMemo } from 'preact/hooks'
 
 import KeyIcons from '@/components/KeyIcons'
 import formatKeyName from '@/utils/format-key-name'
-import Keyboard from '@/utils/keyboard'
+import keyPresentation from '@/utils/key-presentation'
 
 type Props = {
   keyName: string
@@ -15,8 +15,8 @@ export default function KeyWithAnnotation({
 }: Props) {
   const annotation = useMemo(
     () =>
-      Keyboard.annotationOfIcon(keyName) ||
-      Keyboard.annotationOfSymbol(keyName) ||
+      keyPresentation.annotationOfIcon(keyName) ||
+      keyPresentation.annotationOfSymbol(keyName) ||
       keyName,
     [keyName],
   )
@@ -48,8 +48,8 @@ export default function KeyWithAnnotation({
       >
         {formattedAnnotation}
       </span>
-      {Keyboard.hasSymbol(keyName) ? (
-        <span>{Keyboard.symbol(keyName) ?? keyName}</span>
+      {keyPresentation.hasSymbol(keyName) ? (
+        <span>{keyPresentation.symbol(keyName) ?? keyName}</span>
       ) : (
         <KeyIcons class="mx-auto" iconName={annotation} />
       )}

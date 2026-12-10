@@ -284,6 +284,44 @@ test('mixed alternatives retain shifted punctuation normalization when finding a
   expect(state.answeredHistoryMap.get('punctuation')).toEqual([true])
 })
 
+test('Shift+Tab navigation does not answer a modifier-only question when Shift was already held', () => {
+  const shortcut = shortcutFixture('modifier-only', {
+    keyCombinations: [{ ...press('Shift', { shiftKey: true }), key: null }],
+    needsFillInBlankMode: true,
+  })
+  const { state, session, deps } = setup([shortcut])
+
+  session.keyDown(press('Tab', { shiftKey: true }))
+
+  expect(state.isCorrectKeyPressed).toBe(false)
+  expect(state.pressedKeyCombination.hasPressedSomeKey()).toBe(false)
+  expect(state.answeredHistoryMap.size).toBe(0)
+  expect(deps.appendAnswer).not.toHaveBeenCalled()
+
+  session.keyDown(press('Shift', { shiftKey: true }))
+  expect(state.answeredHistoryMap.get(shortcut.id)).toEqual([true])
+})
+
+test.each([
+  'altKey',
+  'ctrlKey',
+  'metaKey',
+  'shiftKey',
+] as const)('Tab answers require the exact expected %s modifier', (modifier) => {
+  const shortcut = shortcutFixture('tab', {
+    keyCombinations: [press('Tab')],
+  })
+  const { state, session, deps } = setup([shortcut])
+
+  session.keyDown(press('Tab', { [modifier]: true }))
+  expect(state.answeredHistoryMap.size).toBe(0)
+  expect(state.pressedKeyCombination.hasPressedSomeKey()).toBe(false)
+  expect(deps.appendAnswer).not.toHaveBeenCalled()
+
+  session.keyDown(press('Tab'))
+  expect(state.answeredHistoryMap.get(shortcut.id)).toEqual([true])
+})
+
 test('reserved shortcuts require an acquired keyboard lock inside fullscreen', () => {
   const shortcut = shortcutFixture('reserved', {
     keyCombinations: [press('n', { metaKey: true })],

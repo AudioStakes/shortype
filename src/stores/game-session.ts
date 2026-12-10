@@ -1,9 +1,6 @@
 import { createEmptyShortcut } from '@/models/empty-shortcut'
-import { createGameSessionStoragePersistence } from '@/stores/game-session-storage'
 import type { Shortcut } from '@/types/interfaces'
 import sample from '@/utils/sample'
-import toggleFullscreen from '@/utils/toggle-fullscreen'
-import { weightedSampleKey } from '@/utils/weighted-sample'
 
 export type GameSessionBootstrap = {
   tool: string
@@ -56,14 +53,3 @@ export const createGameSessionBootstrap = ({
     isFullscreenMode,
   }
 }
-
-export const createGameSessionDeps = () => ({
-  isFullscreenMode: () => !!document.fullscreenElement,
-  sample,
-  weightedSampleKey,
-  scheduleRestartTyping: (callback: () => void) => {
-    setTimeout(callback, import.meta.env.MODE === 'test' ? 0 : 1000)
-  },
-  toggleFullscreen,
-  ...createGameSessionStoragePersistence(),
-})

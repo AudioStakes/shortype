@@ -3,7 +3,7 @@ import GameKey from '@/stores/game-key'
 import { useStrictContext } from '@/utils/use-strict-context'
 
 export default function QuestionShow() {
-  const { state } = useStrictContext(GameKey, 'GameKey')
+  const { snapshot: state } = useStrictContext(GameKey, 'GameKey')
 
   return (
     <div class="flex h-fit min-h-[4rem] w-full max-w-[54rem] flex-col space-y-2 text-center">

@@ -7,7 +7,7 @@ type Props = {
 }
 
 export default function ToolSelect({ onSelectTool }: Props) {
-  const { masteredRateOfEachTool } = useStrictContext(GameKey, 'GameKey')
+  const { snapshot } = useStrictContext(GameKey, 'GameKey')
 
   return (
     <div class="w-full h-fit flex flex-col items-center gap-6 bg-white">
@@ -15,7 +15,7 @@ export default function ToolSelect({ onSelectTool }: Props) {
         <h2 class="my-auto text-base">ツールを選んでください</h2>
       </div>
 
-      {masteredRateOfEachTool().map((toolSummary) => (
+      {snapshot.tools.map((toolSummary) => (
         <ToolCard
           key={toolSummary.name}
           toolName={toolSummary.name}

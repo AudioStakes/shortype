@@ -99,9 +99,13 @@ export const createShortcutTrainingSessionEffects = (
 
   const restoreRemovedShortcuts = () => {
     if (
-      confirm(
-        'すべてのショートカットキーが出題されるようになります。\nよろしいですか？',
-      )
+      (
+        deps.confirmRestoreExcluded ??
+        (() =>
+          confirm(
+            'すべてのショートカットキーが出題されるようになります。\nよろしいですか？',
+          ))
+      )()
     ) {
       deps.restoreAllShortcuts()
       state.removedIdSet = new Set<string>()

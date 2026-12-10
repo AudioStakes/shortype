@@ -1,10 +1,10 @@
 import { expect, test, vi } from 'vitest'
+import { createBrowserTrainingApi } from '@/browser/training-api'
 import {
   ANSWERED_HISTORY_KEY,
   REMOVED_IDS_KEY,
   SCHEMA_VERSION_KEY,
 } from '@/constants/local-storage-keys'
-import createGameStore from '@/stores/game'
 import { createGameSessionStoragePersistence } from '@/stores/game-session-storage'
 import createModalStore from '@/stores/modal'
 import { shortcutFixture } from './shortcut-fixture'
@@ -37,24 +37,25 @@ test('modal actions update one flag and notify once per transition', () => {
   expect(standalone.modalState.isAboutModalVisible).toBe(true)
 })
 
-test('game store exposes session summaries and notifies after every action and restart', async () => {
+test('browser API exposes presentation summaries and publishes actions and restarts', async () => {
   vi.useFakeTimers()
   try {
     const onChange = vi.fn()
-    const store = createGameStore([shortcutFixture('one')], onChange)
-    expect(store.removedShortcutExists).toBe(false)
-    expect(store.isRemovedAll).toBe(false)
-    expect(store.wordsOfDescriptionFilledByCorrectKeys).toEqual([
-      'Meta',
-      '+',
-      'm',
-    ])
-    expect(store.wordsOfDescriptionFilledByPressedKeys).toEqual(['', '+', ''])
-    expect(store.needsFullscreenMode).toBe(false)
-    expect(store.countsOfEachStatus.unanswered.included).toBe(1)
-    expect(store.masteredRateOfEachTool().length).toBeGreaterThan(0)
-    expect(store.categoriesWithMasteredRate('missing')).toEqual([])
-    store.keyDown({
+    const store = createBrowserTrainingApi([shortcutFixture('one')])
+    store.subscribe(onChange)
+    expect(store.getSnapshot().removedShortcutExists).toBe(false)
+    expect(store.getSnapshot().isRemovedAll).toBe(false)
+    expect(
+      store.getSnapshot().correctDescriptionTokens.map((token) => token.value),
+    ).toEqual(['Meta', '+', 'm'])
+    expect(
+      store.getSnapshot().pressedDescriptionTokens.map((token) => token.value),
+    ).toEqual(['', '+', ''])
+    expect(store.getSnapshot().needsFullscreenMode).toBe(false)
+    expect(store.getSnapshot().countsOfEachStatus.unanswered.included).toBe(1)
+    expect(store.getSnapshot().tools.length).toBeGreaterThan(0)
+    expect(store.getSnapshot().tools[0]?.categories.length).toBeGreaterThan(0)
+    store.commands.pressKey({
       altKey: false,
       ctrlKey: false,
       metaKey: true,
@@ -64,21 +65,23 @@ test('game store exposes session summaries and notifies after every action and r
     expect(onChange).toHaveBeenCalledOnce()
     await vi.runOnlyPendingTimersAsync()
     expect(onChange).toHaveBeenCalledTimes(2)
-    const standalone = createGameStore([])
-    standalone.onFullscreenchange()
-    expect(standalone.isRemovedAll).toBe(true)
+    const standalone = createBrowserTrainingApi([])
+    expect(standalone.getSnapshot().isRemovedAll).toBe(true)
+    standalone.dispose()
+    store.dispose()
   } finally {
     vi.useRealTimers()
   }
 })
 
-test('production game store notifies only after the full feedback delay', async () => {
+test('production browser API notifies only after the full feedback delay', async () => {
   vi.stubEnv('MODE', 'production')
   vi.useFakeTimers()
   try {
     const onChange = vi.fn()
-    const store = createGameStore([shortcutFixture('delayed')], onChange)
-    store.keyDown({
+    const store = createBrowserTrainingApi([shortcutFixture('delayed')])
+    store.subscribe(onChange)
+    store.commands.pressKey({
       altKey: false,
       ctrlKey: false,
       metaKey: true,
@@ -87,27 +90,28 @@ test('production game store notifies only after the full feedback delay', async 
     })
     await vi.advanceTimersByTimeAsync(999)
     expect(onChange).toHaveBeenCalledTimes(1)
-    expect(store.state.isListeningKeyboardEvent).toBe(false)
+    expect(store.getSnapshot().isListeningKeyboardEvent).toBe(false)
     await vi.advanceTimersByTimeAsync(1)
     expect(onChange).toHaveBeenCalledTimes(2)
-    expect(store.state.isListeningKeyboardEvent).toBe(true)
+    expect(store.getSnapshot().isListeningKeyboardEvent).toBe(true)
+    store.dispose()
   } finally {
     vi.useRealTimers()
   }
 })
 
-test('game progress subscriptions notify same-page stores and stop updating after cleanup', () => {
+test('progress subscriptions notify same-page APIs and stop updating after cleanup', () => {
   const onChange = vi.fn()
-  const store = createGameStore([shortcutFixture('shared')], onChange)
-  const stopSync = store.startProgressSync()
+  const store = createBrowserTrainingApi([shortcutFixture('shared')])
+  store.subscribe(onChange)
+  const stopSync = store.connect()
   const persistence = createGameSessionStoragePersistence()
   onChange.mockClear()
 
   try {
     persistence.appendAnswer('shared', true)
 
-    expect(store.state.answeredHistoryMap.get('shared')).toEqual([true])
-    expect(store.countsOfEachStatus.mastered.included).toBe(1)
+    expect(store.getSnapshot().countsOfEachStatus.mastered.included).toBe(1)
     expect(onChange).toHaveBeenCalled()
   } finally {
     stopSync()
@@ -115,17 +119,18 @@ test('game progress subscriptions notify same-page stores and stop updating afte
   onChange.mockClear()
   persistence.appendAnswer('shared', false)
 
-  expect(store.state.answeredHistoryMap.get('shared')).toEqual([true])
+  expect(store.getSnapshot().countsOfEachStatus.mastered.included).toBe(1)
   expect(onChange).not.toHaveBeenCalled()
+  store.dispose()
 })
 
 test('a subscribed game records its own answer once while keeping immediate feedback', async () => {
   vi.useFakeTimers()
-  const store = createGameStore([shortcutFixture('own')])
-  const stopSync = store.startProgressSync()
+  const store = createBrowserTrainingApi([shortcutFixture('own')])
+  const stopSync = store.connect()
 
   try {
-    store.keyDown({
+    store.commands.pressKey({
       altKey: false,
       ctrlKey: false,
       metaKey: true,
@@ -133,8 +138,8 @@ test('a subscribed game records its own answer once while keeping immediate feed
       key: 'm',
     })
 
-    expect(store.state.isCorrectKeyPressed).toBe(true)
-    expect(store.state.answeredHistoryMap.get('own')).toEqual([true])
+    expect(store.getSnapshot().isCorrectKeyPressed).toBe(true)
+    expect(store.getSnapshot().countsOfEachStatus.mastered.included).toBe(1)
     expect(
       JSON.parse(localStorage.getItem(ANSWERED_HISTORY_KEY) ?? '{}'),
     ).toEqual({
@@ -142,9 +147,12 @@ test('a subscribed game records its own answer once while keeping immediate feed
     })
 
     await vi.runOnlyPendingTimersAsync()
-    expect(store.state.answeredHistoryMap.get('own')).toEqual([true])
+    expect(
+      JSON.parse(localStorage.getItem(ANSWERED_HISTORY_KEY) ?? '{}'),
+    ).toEqual({ own: [true] })
   } finally {
     stopSync()
+    store.dispose()
     vi.useRealTimers()
   }
 })
@@ -153,8 +161,9 @@ test('storage events refresh game summaries, exclusions, and restored questions'
   const first = shortcutFixture('first')
   const second = shortcutFixture('second')
   const onChange = vi.fn()
-  const store = createGameStore([first, second], onChange)
-  const stopSync = store.startProgressSync()
+  const store = createBrowserTrainingApi([first, second])
+  store.subscribe(onChange)
+  const stopSync = store.connect()
 
   try {
     onChange.mockClear()
@@ -170,32 +179,32 @@ test('storage events refresh game summaries, exclusions, and restored questions'
       }),
     )
 
-    expect(store.state.answeredHistoryMap.get('second')).toEqual([true])
-    expect(store.countsOfEachStatus.mastered.included).toBe(1)
+    expect(store.getSnapshot().countsOfEachStatus.mastered.included).toBe(1)
     expect(onChange).toHaveBeenCalled()
 
     localStorage.setItem(REMOVED_IDS_KEY, JSON.stringify(['first']))
     window.dispatchEvent(
       new StorageEvent('storage', { key: REMOVED_IDS_KEY, storageArea: null }),
     )
-    expect(store.state.shortcut).toBe(first)
-    expect(store.removedShortcutExists).toBe(true)
-    expect(store.countsOfEachStatus.unanswered.removed).toBe(1)
+    expect(store.getSnapshot().shortcut.id).toBe(first.id)
+    expect(store.getSnapshot().removedShortcutExists).toBe(true)
+    expect(store.getSnapshot().countsOfEachStatus.unanswered.removed).toBe(1)
 
     localStorage.setItem(REMOVED_IDS_KEY, JSON.stringify(['first', 'second']))
     window.dispatchEvent(
       new StorageEvent('storage', { key: REMOVED_IDS_KEY, storageArea: null }),
     )
-    expect(store.isRemovedAll).toBe(true)
+    expect(store.getSnapshot().isRemovedAll).toBe(true)
 
     localStorage.setItem(REMOVED_IDS_KEY, JSON.stringify(['first']))
     window.dispatchEvent(
       new StorageEvent('storage', { key: REMOVED_IDS_KEY, storageArea: null }),
     )
-    expect(store.isRemovedAll).toBe(false)
-    expect(store.state.shortcut).toBe(second)
+    expect(store.getSnapshot().isRemovedAll).toBe(false)
+    expect(store.getSnapshot().shortcut.id).toBe(second.id)
   } finally {
     stopSync()
+    store.dispose()
   }
 })
 
@@ -212,7 +221,7 @@ test('fullscreen entry requests keyboard lock before fullscreen and does not dup
   }
   vi.stubGlobal('navigator', { keyboard: { lock, unlock } })
   vi.stubGlobal('document', fullscreenDocument)
-  const store = createGameStore([
+  const store = createBrowserTrainingApi([
     shortcutFixture('reserved', {
       keyCombinations: [
         {
@@ -225,10 +234,10 @@ test('fullscreen entry requests keyboard lock before fullscreen and does not dup
       ],
     }),
   ])
-  const stopLock = store.startKeyboardLock()
+  const stopLock = store.connect()
 
   try {
-    store.keyDown({
+    store.commands.pressKey({
       altKey: false,
       ctrlKey: false,
       metaKey: false,
@@ -240,24 +249,25 @@ test('fullscreen entry requests keyboard lock before fullscreen and does not dup
         .invocationCallOrder[0] ?? 0,
     )
     fullscreenDocument.fullscreenElement = fullscreenElement
-    store.onFullscreenchange()
+    window.dispatchEvent(new Event('fullscreenchange'))
     expect(lock).toHaveBeenCalledOnce()
-    expect(store.state.isKeyboardLocked).toBe(false)
-    expect(store.needsFullscreenMode).toBe(true)
+    expect(store.getSnapshot().isKeyboardLocked).toBe(false)
+    expect(store.getSnapshot().needsFullscreenMode).toBe(true)
 
     lockResult.resolve()
     await Promise.resolve()
     await Promise.resolve()
-    expect(store.state.isKeyboardLocked).toBe(true)
-    expect(store.needsFullscreenMode).toBe(false)
+    expect(store.getSnapshot().isKeyboardLocked).toBe(true)
+    expect(store.getSnapshot().needsFullscreenMode).toBe(false)
 
     fullscreenDocument.fullscreenElement = null
-    store.onFullscreenchange()
-    expect(store.state.isKeyboardLocked).toBe(false)
-    expect(store.needsFullscreenMode).toBe(true)
+    window.dispatchEvent(new Event('fullscreenchange'))
+    expect(store.getSnapshot().isKeyboardLocked).toBe(false)
+    expect(store.getSnapshot().needsFullscreenMode).toBe(true)
     expect(unlock).toHaveBeenCalledOnce()
   } finally {
     stopLock()
+    store.dispose()
     vi.unstubAllGlobals()
   }
 })
@@ -276,26 +286,27 @@ test('leaving fullscreen invalidates a pending keyboard lock and reentry can acq
   const fullscreenElement = document.documentElement
   vi.stubGlobal('navigator', { keyboard: { lock, unlock } })
   vi.stubGlobal('document', fullscreenDocument)
-  const store = createGameStore([])
-  const stopLock = store.startKeyboardLock()
+  const store = createBrowserTrainingApi([])
+  const stopLock = store.connect()
 
   try {
     fullscreenDocument.fullscreenElement = null
-    store.onFullscreenchange()
+    window.dispatchEvent(new Event('fullscreenchange'))
     staleLock.resolve()
     await Promise.resolve()
     await Promise.resolve()
-    expect(store.state.isKeyboardLocked).toBe(false)
+    expect(store.getSnapshot().isKeyboardLocked).toBe(false)
 
     fullscreenDocument.fullscreenElement = fullscreenElement
-    store.onFullscreenchange()
+    window.dispatchEvent(new Event('fullscreenchange'))
     currentLock.resolve()
     await Promise.resolve()
     await Promise.resolve()
-    expect(store.state.isKeyboardLocked).toBe(true)
+    expect(store.getSnapshot().isKeyboardLocked).toBe(true)
     expect(lock).toHaveBeenCalledTimes(2)
   } finally {
     stopLock()
+    store.dispose()
     vi.unstubAllGlobals()
   }
 })

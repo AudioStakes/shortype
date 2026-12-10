@@ -1,9 +1,7 @@
 import { describe, expect, test, vi } from 'vitest'
 
-import {
-  createGameSessionBootstrap,
-  createGameSessionDeps,
-} from '@/stores/game-session'
+import { createBrowserTrainingDeps } from '@/browser/training-api'
+import { createGameSessionBootstrap } from '@/stores/game-session'
 
 describe('game-session', () => {
   test('falls back to an empty shortcut when no shortcuts are available', () => {
@@ -62,7 +60,7 @@ test('production bootstrap samples available shortcuts and dependencies schedule
       isFullscreenMode: false,
     })
     expect(bootstrap.shortcut).toBe(second)
-    const deps = createGameSessionDeps()
+    const deps = createBrowserTrainingDeps()
     expect(deps.isFullscreenMode()).toBe(false)
     const callback = vi.fn()
     deps.scheduleRestartTyping(callback)
@@ -80,7 +78,7 @@ import { shortcutFixture } from './shortcut-fixture'
 test('test dependencies resume on the next timer turn', async () => {
   vi.useFakeTimers()
   try {
-    const deps = createGameSessionDeps()
+    const deps = createBrowserTrainingDeps()
     const callback = vi.fn()
     deps.scheduleRestartTyping(callback)
     expect(callback).not.toHaveBeenCalled()

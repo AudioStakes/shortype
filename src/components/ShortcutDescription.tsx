@@ -1,6 +1,5 @@
 import Key from '@/components/Key'
 import GameKey from '@/stores/game-key'
-import Keyboard from '@/utils/keyboard'
 import { useStrictContext } from '@/utils/use-strict-context'
 
 type Props = {
@@ -10,21 +9,17 @@ type Props = {
 export default function ShortcutDescription({
   isFillInBlankMode = false,
 }: Props) {
-  const {
-    wordsOfDescriptionFilledByCorrectKeys,
-    wordsOfDescriptionFilledByPressedKeys,
-  } = useStrictContext(GameKey, 'GameKey')
-
+  const { snapshot } = useStrictContext(GameKey, 'GameKey')
   const words = isFillInBlankMode
-    ? wordsOfDescriptionFilledByPressedKeys
-    : wordsOfDescriptionFilledByCorrectKeys
+    ? snapshot.pressedDescriptionTokens
+    : snapshot.correctDescriptionTokens
 
   return (
     <div class="flex flex-wrap justify-center items-center align-center space-x-2">
-      {words.map((word, index) => (
+      {words.map(({ value: word, isKey }, index) => (
         // biome-ignore lint/suspicious/noArrayIndexKey: tokens keep their position as blank keys are filled
         <div key={`${word}-${index}`}>
-          {Keyboard.isKey(word) || word === '' ? (
+          {isKey ? (
             <Key keyName={word} class="scale-[0.8]" />
           ) : (
             <span class="text-xl">{word}</span>
