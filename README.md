@@ -22,6 +22,12 @@ https://shortype.vercel.app/
 
 For the migration summary and the practical benefits of the UnoCSS switch, see [docs/unocss-migration.md](docs/unocss-migration.md).
 
+## UI and application interface
+
+The training UI reads immutable snapshots and invokes commands through a local
+`TrainingApi`. See [the interface guide](docs/ui-application-api.md) for UI
+replacement, browser integration, lifecycle, and testing responsibilities.
+
 ## Available apps for training
 
 - Google Chrome

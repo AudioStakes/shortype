@@ -7,7 +7,8 @@ const CIRCUMFERENCE = 100
 const RADIUS = CIRCUMFERENCE / Math.PI / 2
 
 export default function PieChart() {
-  const { countsOfEachStatus } = useStrictContext(GameKey, 'GameKey')
+  const { snapshot } = useStrictContext(GameKey, 'GameKey')
+  const { countsOfEachStatus } = snapshot
   const [isHovered, setIsHovered] = useState(false)
   const [isPinned, setIsPinned] = useState(false)
   const isShowCircleDescription = isHovered || isPinned

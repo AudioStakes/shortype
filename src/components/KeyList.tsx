@@ -1,7 +1,7 @@
 import Key from '@/components/Key'
 
 type Props = {
-  keys: string[]
+  keys: readonly string[]
 }
 
 export default function KeyList({ keys }: Props) {

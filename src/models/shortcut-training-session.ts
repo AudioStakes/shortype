@@ -43,7 +43,10 @@ export type ShortcutTrainingSessionDeps = {
   isFullscreenMode: () => boolean
   sample: typeof sample
   weightedSampleKey: typeof weightedSampleKey
-  scheduleRestartTyping: (callback: () => void) => void
+  // biome-ignore lint/suspicious/noConfusingVoidType: existing schedulers return void; cancellable adapters may return cleanup.
+  scheduleRestartTyping: (callback: () => void) => void | (() => void)
+  confirmRestoreExcluded?: () => boolean
+  searchShortcuts?: (args: { tool: string; categories: string[] }) => Shortcut[]
   toggleFullscreen: () => void
   appendAnswer: (id: string, result: boolean) => void
   removeShortcut: (id: string) => void
@@ -292,6 +295,55 @@ export const createShortcutTrainingSession = (
     resetTypingState,
   )
 
+  const canInteract = () => !isRemovedAll() && state.isListeningKeyboardEvent
+
+  const skip = () => {
+    if (!canInteract()) {
+      return
+    }
+    state.shortcut = nextShortcut()
+    resetTypingState()
+  }
+
+  const excludeCurrent = () => {
+    if (canInteract()) {
+      effects.respondToRemoveKey()
+    }
+  }
+
+  const openSelection = () => {
+    if (canInteract()) {
+      effects.respondToSelectToolsKey()
+    }
+  }
+
+  const toggleFullscreen = () => {
+    if (canInteract()) {
+      effects.toggleFullscreen()
+    }
+  }
+
+  const revealAnswer = () => {
+    if (
+      canInteract() &&
+      !state.isShowCorrectKeyPressed &&
+      (!state.shortcut.isAvailable || needsFullscreenMode())
+    ) {
+      effects.respondToShowCorrectKey()
+    }
+  }
+
+  const scoreSelf = (correct: boolean) => {
+    if (!canInteract() || !state.isShowCorrectKeyPressed) {
+      return
+    }
+    if (correct) {
+      effects.respondToMarkSelfAsCorrectKey()
+    } else {
+      effects.respondToMarkSelfAsWrongKey()
+    }
+  }
+
   const judge = () => {
     if (!state.pressedKeyCombination.hasPressedSomeKey()) {
       return
@@ -312,23 +364,22 @@ export const createShortcutTrainingSession = (
       state.pressedKeyCombination.isOnlyEnterKey() &&
       !currentCorrectKeyCombinations.hasOnlyEnterKey()
     ) {
-      state.shortcut = nextShortcut()
-      resetTypingState()
+      skip()
       return
     }
 
     if (state.pressedKeyCombination.isRemoveKey()) {
-      effects.respondToRemoveKey()
+      excludeCurrent()
       return
     }
 
     if (state.pressedKeyCombination.isSelectToolsKey()) {
-      effects.respondToSelectToolsKey()
+      openSelection()
       return
     }
 
     if (state.pressedKeyCombination.isToggleFullscreenKey()) {
-      effects.toggleFullscreen()
+      toggleFullscreen()
       return
     }
 
@@ -358,17 +409,17 @@ export const createShortcutTrainingSession = (
         !state.isShowCorrectKeyPressed &&
         state.pressedKeyCombination.isShowCorrectKey()
       ) {
-        effects.respondToShowCorrectKey()
+        revealAnswer()
       } else if (
         state.isShowCorrectKeyPressed &&
         state.pressedKeyCombination.isMarkedSelfAsCorrectKey()
       ) {
-        effects.respondToMarkSelfAsCorrectKey()
+        scoreSelf(true)
       } else if (
         state.isShowCorrectKeyPressed &&
         state.pressedKeyCombination.isMarkedSelfAsWrongKey()
       ) {
-        effects.respondToMarkSelfAsWrongKey()
+        scoreSelf(false)
       }
     }
   }
@@ -378,7 +429,21 @@ export const createShortcutTrainingSession = (
       return
     }
 
-    state.pressedKeyCombination.keyDown(keyCombinable)
+    if (
+      keyCombinable.key === 'Tab' &&
+      !state.shortcut.keyCombinations.some(
+        (combination) =>
+          combination.key === 'Tab' &&
+          combination.altKey === keyCombinable.altKey &&
+          combination.ctrlKey === keyCombinable.ctrlKey &&
+          combination.metaKey === keyCombinable.metaKey &&
+          combination.shiftKey === keyCombinable.shiftKey,
+      )
+    ) {
+      return
+    }
+
+    state.pressedKeyCombination.keyDown({ ...keyCombinable })
     judge()
   }
 
@@ -397,10 +462,12 @@ export const createShortcutTrainingSession = (
   const selectToolAndCategories = (tool: string, categories: string[]) => {
     effects.selectToolAndCategories(tool, categories)
 
-    state.shortcuts = shortcutCatalog.searchShortcuts({
-      tool,
-      categories,
-    })
+    state.shortcuts = (deps.searchShortcuts ?? shortcutCatalog.searchShortcuts)(
+      {
+        tool,
+        categories,
+      },
+    )
 
     state.shortcut =
       state.shortcuts.find(
@@ -442,6 +509,12 @@ export const createShortcutTrainingSession = (
     keyDown,
     keyUp,
     judge,
+    skip,
+    excludeCurrent,
+    openSelection,
+    toggleFullscreen,
+    revealAnswer,
+    scoreSelf,
     restoreRemovedShortcuts,
     selectToolAndCategories,
     exitSelectionOfToolAndCategories,

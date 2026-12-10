@@ -9,8 +9,7 @@ import ModalKey from '@/stores/modal-key'
 import { useStrictContext } from '@/utils/use-strict-context'
 
 export default function ToolsAndCategoriesModal() {
-  const { state, selectToolAndCategories, exitSelectionOfToolAndCategories } =
-    useStrictContext(GameKey, 'GameKey')
+  const { snapshot: state, commands } = useStrictContext(GameKey, 'GameKey')
   const { modalState, hideToolsAndCategoriesModal } = useStrictContext(
     ModalKey,
     'ModalKey',
@@ -18,13 +17,13 @@ export default function ToolsAndCategoriesModal() {
   const [tool, setTool] = useState('')
 
   const select = (categories: string[]) => {
-    selectToolAndCategories(tool, categories)
+    commands.selectToolAndCategories(tool, categories)
     setTool('')
     hideToolsAndCategoriesModal()
   }
 
   const hide = () => {
-    exitSelectionOfToolAndCategories()
+    commands.closeSelection()
     setTool('')
     hideToolsAndCategoriesModal()
   }

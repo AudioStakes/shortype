@@ -2,15 +2,15 @@ import { createContext, h } from 'preact'
 import { expect, test, vi } from 'vitest'
 
 import App from '@/App'
+import { createBrowserTrainingApi } from '@/browser/training-api'
 import IconGlyph from '@/components/IconGlyph'
 import Key from '@/components/Key'
 import KeyIcons from '@/components/KeyIcons'
 import KeyWithAnnotation from '@/components/KeyWithAnnotation'
 import PieChart from '@/components/PieChart'
 import PieChartOfMasteredRate from '@/components/PieChartOfMasteredRate'
-import createGameStore from '@/stores/game'
 import GameKey from '@/stores/game-key'
-import Keyboard from '@/utils/keyboard'
+import keyPresentation from '@/utils/key-presentation'
 import { useStrictContext } from '@/utils/use-strict-context'
 import Unsupported from '@/views/Unsupported'
 
@@ -106,8 +106,8 @@ test('key annotations adapt to multiline and long labels and preserve symbol fal
   expect(render(h(Key, { keyName: 'Unknown' })).container.className).toContain(
     'text-lg',
   )
-  vi.spyOn(Keyboard, 'hasSymbol').mockReturnValue(true)
-  vi.spyOn(Keyboard, 'symbol').mockReturnValue(undefined)
+  vi.spyOn(keyPresentation, 'hasSymbol').mockReturnValue(true)
+  vi.spyOn(keyPresentation, 'symbol').mockReturnValue(undefined)
   expect(
     render(h(KeyWithAnnotation, { keyName: 'MissingSymbol' })).container
       .textContent,
@@ -115,8 +115,9 @@ test('key annotations adapt to multiline and long labels and preserve symbol fal
 })
 
 test('complete mastery uses compact chart labels and touch never opens hover details', async () => {
-  const game = {
-    ...createGameStore(),
+  const api = createBrowserTrainingApi()
+  const snapshot = {
+    ...api.getSnapshot(),
     countsOfEachStatus: {
       mastered: { included: 1, removed: 0 },
       unmastered: { included: 0, removed: 0 },
@@ -124,7 +125,11 @@ test('complete mastery uses compact chart labels and touch never opens hover det
     },
   }
   const { container } = render(
-    h(GameKey.Provider, { value: game }, h(PieChart, {})),
+    h(
+      GameKey.Provider,
+      { value: { snapshot, commands: api.commands } },
+      h(PieChart, {}),
+    ),
   )
   const button = container.querySelector('button')
   if (!button) {

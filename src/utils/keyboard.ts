@@ -5,10 +5,6 @@ import KEY_REGEXP, {
   DENY_LIST_OF_KEY_REGEXP,
   UNDETECTABLE_KEY_REGEXP,
 } from '@/constants/key-regexp'
-import KEY_TO_ANNOTATION_MAP from '@/constants/key-to-annotation-map'
-import KEY_TO_ICON_ANNOTATION_MAP from '@/constants/key-to-icon-annotation-map'
-import KEY_TO_SYMBOL_MAP from '@/constants/key-to-symbol-map'
-import SYMBOLIC_KEY_TO_ANNOTATION_MAP from '@/constants/symbolic-key-to-annotation-map'
 import UNDEFINED_CODE_TO_KEY_MAP from '@/constants/undefined-code-to-key-map'
 import type { NavigatorKeyboard } from '@/types/interfaces'
 
@@ -21,28 +17,6 @@ export default class Keyboard {
 
   static isUndetectableKey(word: string) {
     return UNDETECTABLE_KEY_REGEXP.test(word)
-  }
-
-  static hasSymbol(key: string) {
-    return KEY_TO_SYMBOL_MAP.has(key) || SYMBOLIC_KEY_TO_ANNOTATION_MAP.has(key)
-  }
-
-  static hasIcon(key: string) {
-    return KEY_TO_ICON_ANNOTATION_MAP.has(key)
-  }
-
-  static annotationOfIcon(key: string) {
-    return KEY_TO_ICON_ANNOTATION_MAP.get(key)
-  }
-
-  static symbol(key: string) {
-    return KEY_TO_SYMBOL_MAP.get(key)
-  }
-
-  static annotationOfSymbol(key: string) {
-    return (
-      KEY_TO_ANNOTATION_MAP.get(key) ?? SYMBOLIC_KEY_TO_ANNOTATION_MAP.get(key)
-    )
   }
 
   static splitByKeyDescription(description: string) {

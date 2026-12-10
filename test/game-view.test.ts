@@ -553,6 +553,26 @@ test('uses available keyboard capabilities and clears released modifier keys', a
   await waitFor(() => expect(within(pressed).queryByTestId('Meta')).toBeNull())
 })
 
+test('released modifiers preserve the empty entered-key list until typing restarts', async () => {
+  const { getByTestId } = renderGameView()
+  const pressed = getByTestId('pressed-key-combination')
+  expect(pressed.textContent).toContain(
+    'ショートカットキーを入力してください...',
+  )
+
+  await pressKey('Meta')
+  dispatchKeyboardEvent('keyup', 'Meta')
+
+  await waitFor(() => {
+    expect(pressed.querySelector('kbd')).toBeNull()
+    expect(pressed.textContent).not.toContain(
+      'ショートカットキーを入力してください...',
+    )
+    expect(pressed.lastElementChild?.tagName).toBe('DIV')
+    expect(pressed.lastElementChild?.childElementCount).toBe(0)
+  })
+})
+
 test('refreshes keyboard layout on focus and visibility, then cleans up its listeners', async () => {
   vi.spyOn(Keyboard.prototype, 'key').mockRestore()
   const getLayoutMap = vi

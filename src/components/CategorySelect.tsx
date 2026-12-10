@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'preact/hooks'
+import { useState } from 'preact/hooks'
 
 import Button from '@/components/Button'
 import CategoryCard from '@/components/CategoryCard'
@@ -19,14 +19,11 @@ export default function CategorySelect({
   onSelectToolAndCategories,
   onResetTool,
 }: Props) {
-  const { categoriesWithMasteredRate } = useStrictContext(GameKey, 'GameKey')
-  const categoriesWithRate = useMemo(
-    () => categoriesWithMasteredRate(tool),
-    [tool, categoriesWithMasteredRate],
-  )
-  const selectableCategories = useMemo(
-    () => categoriesWithRate.map((category) => category.name),
-    [categoriesWithRate],
+  const { snapshot } = useStrictContext(GameKey, 'GameKey')
+  const categoriesWithRate =
+    snapshot.tools.find((item) => item.name === tool)?.categories ?? []
+  const selectableCategories = categoriesWithRate.map(
+    (category) => category.name,
   )
   const [selectedCategories, setSelectedCategories] = useState(
     () => new Set(categories),

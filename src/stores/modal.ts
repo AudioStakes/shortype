@@ -1,4 +1,20 @@
-const createModalStore = (onChange: () => void = () => undefined) => {
+export interface ModalStore {
+  readonly modalState: {
+    readonly isAboutModalVisible: boolean
+    readonly isPrivacyModalVisible: boolean
+    readonly isToolsAndCategoriesModalVisible: boolean
+  }
+  readonly showAboutModal: () => void
+  readonly hideAboutModal: () => void
+  readonly showPrivacyModal: () => void
+  readonly hidePrivacyModal: () => void
+  readonly showToolsAndCategoriesModal: () => void
+  readonly hideToolsAndCategoriesModal: () => void
+}
+
+const createModalStore = (
+  onChange: () => void = () => undefined,
+): ModalStore => {
   const modalState = {
     isAboutModalVisible: false,
     isPrivacyModalVisible: false,
@@ -50,4 +66,3 @@ const createModalStore = (onChange: () => void = () => undefined) => {
 }
 
 export default createModalStore
-export type ModalStore = ReturnType<typeof createModalStore>

@@ -1,6 +1,6 @@
 import KeyWithAnnotation from '@/components/KeyWithAnnotation'
 import formatKeyName from '@/utils/format-key-name'
-import Keyboard from '@/utils/keyboard'
+import keyPresentation from '@/utils/key-presentation'
 
 type Props = {
   keyName: string
@@ -22,7 +22,7 @@ const getSizeClass = (keyName: string) => {
 }
 
 export default function Key({ keyName, class: className }: Props) {
-  if (Keyboard.hasSymbol(keyName) || Keyboard.hasIcon(keyName)) {
+  if (keyPresentation.hasSymbol(keyName) || keyPresentation.hasIcon(keyName)) {
     return <KeyWithAnnotation keyName={keyName} class={className ?? ''} />
   }
 

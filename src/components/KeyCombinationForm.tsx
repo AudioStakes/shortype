@@ -8,7 +8,8 @@ import { useStrictContext } from '@/utils/use-strict-context'
 import ShortcutDescription from './ShortcutDescription'
 
 export default function KeyCombinationForm() {
-  const { state, needsFullscreenMode } = useStrictContext(GameKey, 'GameKey')
+  const { snapshot: state } = useStrictContext(GameKey, 'GameKey')
+  const { needsFullscreenMode } = state
 
   return (
     <div
@@ -55,8 +56,8 @@ export default function KeyCombinationForm() {
         <RequestFullScreenOrSelfScoring />
       ) : state.shortcut.needsFillInBlankMode ? (
         <ShortcutDescription isFillInBlankMode={true} />
-      ) : state.pressedKeyCombination.hasPressedSomeKey() ? (
-        <KeyList keys={state.pressedKeyCombination.keys()} />
+      ) : state.hasPressedSomeKey ? (
+        <KeyList keys={state.pressedKeys} />
       ) : state.isWrongKeyPressed ? (
         <span>正解を入力してみましょう</span>
       ) : (

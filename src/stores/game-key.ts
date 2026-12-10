@@ -1,6 +1,14 @@
 import { createContext } from 'preact'
 
-import type { GameStore } from '@/stores/game'
+import type {
+  TrainingCommands,
+  TrainingSnapshot,
+} from '@/application/training-api'
 
-const GameKey = createContext<GameStore | undefined>(undefined)
+interface TrainingPresentation {
+  readonly snapshot: TrainingSnapshot
+  readonly commands: TrainingCommands
+}
+
+const GameKey = createContext<TrainingPresentation | undefined>(undefined)
 export default GameKey
